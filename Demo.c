@@ -7,5 +7,7 @@ int main()
     int a =10;
     int b =770;
      int d = a+b;
+
+     //hello this is raju
     return 0;
 }
